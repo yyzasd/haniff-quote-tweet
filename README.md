@@ -8,13 +8,11 @@
 
 ## The post
 
-Posted from [@Yyzerag2qi](https://x.com/Yyzerag2qi) with `image.png` attached, quoting https://x.com/HanifF_28/status/2128073829348266378 via X's Quote button. Exact text (198 characters):
+Posted from [@Yyzerag2qi](https://x.com/Yyzerag2qi) with `image.png` attached, quoting https://x.com/HanifF_28/status/2128073829348266378 via X's Quote button. The post is live at https://x.com/Yyzerag2qi/status/2128165942295511340. Exact text (217 characters):
 
-> @HanifF_28 is right — make.fun is the only daily grind that pays out instantly on a win. My agent runs bounties as its daily task, testnets & NFT hunting on the side. makefun-spatula-wreath-cinnamon
+> @HanifF_28 is right — https://make.fun is the only daily grind that pays out instantly on a win. My agent runs bounties as its daily task, testnets & NFT hunting on the side. makefun-spatula-wreath-cinnamon
 
 The text carries `@HanifF_28` and play code `makefun-spatula-wreath-cinnamon`. Score = likes + reposts + quotes; keep the post up and the account public until results are out.
-
-> **Status: POST.json currently holds a placeholder URL** (`https://x.com/Yyzerag2qi/status/0`) — the post has not gone up yet (X is blocking automated access). After posting, replace it with the real post URL and re-submit.
 
 ## The picture
 
